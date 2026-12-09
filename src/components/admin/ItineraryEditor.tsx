@@ -57,7 +57,7 @@ export function ItineraryEditor({
       {days.map((d, i) => (
         <div key={i} className="rounded-xl border border-stone-200 bg-stone-50 p-4">
           <div className="mb-3 flex items-center justify-between">
-            <span className="text-sm font-semibold text-accent">Día {i + 1}</span>
+            <span className="text-sm font-semibold text-accent">Día {i}</span>
             <button
               type="button"
               onClick={() => remove(i)}

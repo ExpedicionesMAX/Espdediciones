@@ -305,11 +305,12 @@ export default async function ExpeditionDetailPage({
             <section>
               <h2 className="font-display text-2xl font-semibold text-ink">{texts.expItinerario}</h2>
               <ol className="mt-6 space-y-6 border-l border-stone-200 pl-6">
-                {exp.itinerary.map((day) => (
+                {/* El itinerario arranca en el Día 0 (el número guardado empieza en 1, solo cambia lo que se muestra). */}
+                {exp.itinerary.map((day, i) => (
                   <li key={day.id} className="relative">
                     <span className="absolute -left-[31px] top-1 flex h-4 w-4 items-center justify-center rounded-full bg-accent ring-4 ring-paper" />
                     <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-                      Día {day.dayNumber}
+                      Día {i}
                     </p>
                     <h3 className="mt-1 font-medium text-ink">{day.title}</h3>
                     {day.description && (
